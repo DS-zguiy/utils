@@ -10,7 +10,7 @@
           :class="[
             'px-3 py-2 text-sm font-medium rounded transition-all',
             activeAlgorithm === algorithm.type 
-              ? 'bg-primary text-white shadow-sm' 
+              ? 'bg-primary-500 text-white shadow-sm'
               : 'bg-block text-secondary border hover:bg-hover'
           ]"
           @click="setActiveAlgorithm(algorithm.type)"
@@ -27,7 +27,7 @@
         <button
           :class="[
             'flex-1 px-4 py-2 text-sm font-medium rounded transition-all',
-            !isDecoding ? 'bg-primary text-white' : 'bg-block text-secondary border'
+            !isDecoding ? 'bg-primary-500 text-white' : 'bg-block text-secondary border'
           ]"
           @click="isDecoding = false"
         >
@@ -36,7 +36,7 @@
         <button
           :class="[
             'flex-1 px-4 py-2 text-sm font-medium rounded transition-all',
-            isDecoding ? 'bg-primary text-white' : 'bg-block text-secondary border'
+            isDecoding ? 'bg-primary-500 text-white' : 'bg-block text-secondary border'
           ]"
           @click="isDecoding = true"
         >

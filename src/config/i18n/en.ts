@@ -99,114 +99,54 @@ export default {
       unicode_decode: 'Unicode Decode'
     },
     chrome_bookmark_recovery: {
-      title: 'Chrome Bookmarks Recovery Tool',
-      description: 'Recover your lost Chrome bookmarks from local backup files or Google server',
-      
-      // 标签页
-      windows: 'Windows',
-      mac: 'Mac',
-      linux: 'Linux',
-      google: 'Google Server',
-      
-      // 文件上传区域
-      fileUpload: {
-        title: 'Choose a file or drag it here',
-        dragHint: 'Drag Chrome bookmark files here',
-        chooseFile: 'Choose file',
-        dropHint: 'Search with the keyword of "Bookmarks" and select all the files found.',
-        loading: 'Loading...',
-        ready: 'Download ready',
-        downloaded: 'Downloaded',
-        error: 'Error! The file is invalid. Try again!',
-        bookmarksFound: 'bookmarks found'
-      },
-      
-      // 操作系统说明
-      instructions: {
-        windows: {
-          title: 'Here is how to recover your lost bookmarks (Windows):',
-          steps: [
-            'Copy C:\\Users\\%username%\\AppData\\Local\\Google\\Chrome\\User Data into File Explorer.',
-            'In search bar, type Bookmarks, you will see a list of files named Bookmarks and/or Bookmarks.bak. (Note: If there is more than one user using the same Chrome, bookmarks from other users will be listed too)',
-            'Select all the files with mouse and drag them to the block below.',
-            'Download all the HTML files.',
-            'Open each HTML file with Chrome and determine the HTML file that contains your bookmarks. (Note: The largest file is most likely the correct one)',
-            'In your Chrome browser, click the Chrome menu icon and go to Bookmarks > Bookmark Manager.',
-            'Click the menu icon beside search bar and click "Import Bookmarks".',
-            'Select the HTML file that contains your bookmarks.',
-            'Your bookmarks should now be imported back to Chrome.'
-          ]
-        },
-        mac: {
-          title: 'Here is how to recover your lost bookmarks (Mac):',
-          steps: [
-            'In the Mac menu bar at the top of the screen, click Go.',
-            'Select Go to Folder.',
-            'Type ~/Library/Application Support/Google/Chrome and click Go.',
-            'In search bar, type Bookmarks, you will see a list of files named Bookmarks and/or Bookmarks.bak. (Note: If there is more than one user using the same Chrome, bookmarks from other users will be listed too)',
-            'Select all the files with mouse and drag them to the block below.',
-            'Download all the HTML files.',
-            'Open each HTML file with Chrome and determine the HTML file that contains your bookmarks. (Note: The largest file is most likely the correct one)',
-            'In your Chrome browser, click the Chrome menu icon and go to Bookmarks > Bookmark Manager.',
-            'Click the menu icon beside search bar and click "Import Bookmarks".',
-            'Select the HTML file that contains your bookmarks.',
-            'Your bookmarks should now be imported back to Chrome.'
-          ]
-        },
-        linux: {
-          title: 'Here is how to recover your lost bookmarks (Linux):',
-          steps: [
-            'Open your file explorer (Nautilus, Dolphin ...).',
-            'Go to ~/.config/google-chrome (Use Ctrl+L on Nautilus).',
-            'Search for Bookmarks*, you will see a list of files named Bookmarks and/or Bookmarks.bak. (Note: If there is more than one user using the same Chrome, bookmarks from other users will be listed too)',
-            'Select all the files with mouse and drag them to the block below.',
-            'Download all the HTML files.',
-            'Open each HTML file with Chrome and determine the HTML file that contains your bookmarks. (Note: The largest file is most likely the correct one)',
-            'In your Chrome browser, click the Chrome menu icon and go to Bookmarks > Bookmark Manager.',
-            'Click the menu icon beside search bar and click "Import Bookmarks".',
-            'Select the HTML file that contains your bookmarks.',
-            'Your bookmarks should now be imported back to Chrome.'
-          ]
-        },
-        google: {
-          title: 'If you are sure that Chrome sync data stored in Google server still have your bookmarks, here is how to retrieve them from Google server:',
-          steps: [
-            'Go to Google Takeout and sign in to the Google Account used for Chrome Sync.',
-            'Click the "Select None" button.',
-            'Check "Chrome" in product list.',
-            'Expand "All Chrome data types".',
-            'Click the "Select Chrome data" option.',
-            'In the popup, check the "Bookmarks" option and uncheck the rest.',
-            'Scroll down to the bottom of the page and click "Next" button.',
-            'Click the "Create archive" button.',
-            'Download and unzip the archive.',
-            'In the unzipped folder, navigate to "Chrome" folder. The HTML file named "Bookmarks" is the one we need.',
-            'In your Chrome browser, click the Chrome menu icon and go to Bookmarks > Bookmark Manager.',
-            'Click the menu icon beside search bar and click "Import Bookmarks".',
-            'Select the HTML file that contains your bookmarks.',
-            'Your bookmarks should now be imported back to Chrome.'
-          ]
-        }
-      },
-      
-      // 其他恢复方式
-      otherMethods: {
-        title: 'Other ways to recover bookmarks',
-        personalBackup: {
-          title: 'Personal backup',
-          content: 'In the case when backups of your computer are available, find the bookmarks files in the backups, upload them to this tool and continue with the steps above.'
-        },
-        oldDevices: {
-          title: 'Recover from old devices',
-          content: 'Do you have a device (e.g: old laptop) that is signed in to your Google Account and it hasn\'t been synced since the moment your bookmarks were lost? If so, find the files in this device, upload them to this tool and continue with the steps above.'
-        },
-        tipsAndTricks: {
-          title: 'Tips and tricks',
-          content: 'You can use this tool or Export Bookmarks function in Bookmark Manager to generate HTML file that can be used as archive/backup of your bookmarks. Regularly making backup is useful in case your bookmarks get lost again in the future.'
-        }
-      },
-      
-      disclaimer: 'Disclaimer: this is not an official Google product.'
+      title: 'Chrome Bookmark Recovery',
+      description: 'Chrome browser bookmark file recovery tool',
+      upload_file: 'Upload Bookmark File',
+      file_analysis: 'File Analysis',
+      bookmark_list: 'Bookmark List',
+      export_bookmarks: 'Export Bookmarks',
+      recovery_success: 'Recovery Successful',
+      file_format_error: 'File Format Error'
+    },
+    seal_generator: {
+      title: 'Seal Generator',
+      description: 'Electronic seal creation tool, supports company and personal seals',
+      basic_settings: 'Basic Settings',
+      text_settings: 'Text Settings',
+      border_settings: 'Border Settings',
+      seal_type: 'Seal Type',
+      company_round: 'Company Round Seal',
+      company_oval: 'Company Oval Seal',
+      personal_square: 'Personal Square Seal',
+      personal_round: 'Personal Round Seal',
+      seal_size: 'Seal Size',
+      seal_color: 'Seal Color',
+      background_color: 'Background Color',
+      main_text: 'Main Text',
+      center_text: 'Center Text',
+      header_text: 'Header Text',
+      sub_text: 'Sub Text',
+      font_size: 'Font Size',
+      main_font_size: 'Main Font Size',
+      center_font_size: 'Center Font Size',
+      outer_border_width: 'Outer Border Width',
+      inner_border_width: 'Inner Border Width',
+      show_star: 'Show Star',
+      generate_seal: 'Generate Seal',
+      download_seal: 'Download Seal',
+      clear_all: 'Clear All',
+      seal_preview: 'Seal Preview',
+      company_name_placeholder: 'Company Name',
+      personal_name_placeholder: 'Name',
+      center_text_placeholder: 'Seal',
+      header_text_placeholder: 'e.g., Head Office, Branch',
+      sub_text_placeholder: 'e.g., Co., Ltd., Corp.',
+      preview_tip: 'Please fill in seal information and click generate',
+      usage_instructions: 'Usage Instructions',
+      company_seal_features: 'Company Seal Features',
+      personal_seal_features: 'Personal Seal Features',
+      important_notice: 'Important Notice',
+      legal_notice: 'The seals generated by this tool are for learning and testing purposes only. Do not use for illegal purposes. Official company seals need to be registered with relevant authorities.'
     }
   }
 } 

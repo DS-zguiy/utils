@@ -150,7 +150,8 @@ const toolComponentMap: Record<string, () => Promise<any>> = {
   image_to_ico: () => import('@/components/tools/ImageToIco.vue'),
   cron_generator: () => import('@/components/tools/CronGenerator.vue'),
   http_tester: () => import('@/components/tools/HttpTester.vue'),
-  chrome_bookmark_recovery: () => import('@/components/tools/ChromeBookmarkRecovery.vue')
+  chrome_bookmark_recovery: () => import('@/components/tools/ChromeBookmarkRecovery.vue'),
+  seal_generator: () => import('@/components/tools/SealGenerator.vue')
 }
 
 // 加载工具组件

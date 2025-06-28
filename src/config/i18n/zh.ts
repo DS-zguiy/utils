@@ -550,114 +550,54 @@ export default {
       validate: '验证'
     },
     chrome_bookmark_recovery: {
-      title: 'Chrome书签恢复工具',
-      description: '恢复丢失的Chrome书签，支持从本地备份文件或Google服务器导入',
-      
-      // 标签页
-      windows: 'Windows',
-      mac: 'Mac',
-      linux: 'Linux',
-      google: 'Google服务器',
-      
-      // 文件上传区域
-      fileUpload: {
-        title: '选择文件或拖拽到此处',
-        dragHint: '拖拽Chrome书签文件到此处',
-        chooseFile: '选择文件',
-        dropHint: '使用关键词"Bookmarks"搜索并选择找到的所有文件',
-        loading: '加载中...',
-        ready: '准备下载',
-        downloaded: '已下载',
-        error: '错误！文件无效，请重试！',
-        bookmarksFound: '个书签'
-      },
-      
-      // 操作系统说明
-      instructions: {
-        windows: {
-          title: '以下是恢复丢失书签的方法 (Windows):',
-          steps: [
-            '复制 C:\\Users\\%username%\\AppData\\Local\\Google\\Chrome\\User Data 到文件资源管理器',
-            '在搜索栏中输入 Bookmarks，你会看到名为 Bookmarks 和/或 Bookmarks.bak 的文件列表（注意：如果有多个用户使用同一个Chrome，其他用户的书签也会被列出）',
-            '用鼠标选择所有文件并拖拽到下面的区域',
-            '下载所有HTML文件',
-            '用Chrome打开每个HTML文件，确定包含你的书签的HTML文件（注意：最大的文件很可能是正确的）',
-            '在Chrome浏览器中，点击Chrome菜单图标，进入 书签 > 书签管理器',
-            '点击搜索栏旁边的菜单图标，点击"导入书签"',
-            '选择包含你的书签的HTML文件',
-            '你的书签现在应该已导入回Chrome'
-          ]
-        },
-        mac: {
-          title: '以下是恢复丢失书签的方法 (Mac):',
-          steps: [
-            '在屏幕顶部的Mac菜单栏中，点击前往',
-            '选择前往文件夹',
-            '输入 ~/Library/Application Support/Google/Chrome 并点击前往',
-            '在搜索栏中输入 Bookmarks，你会看到名为 Bookmarks 和/或 Bookmarks.bak 的文件列表（注意：如果有多个用户使用同一个Chrome，其他用户的书签也会被列出）',
-            '用鼠标选择所有文件并拖拽到下面的区域',
-            '下载所有HTML文件',
-            '用Chrome打开每个HTML文件，确定包含你的书签的HTML文件（注意：最大的文件很可能是正确的）',
-            '在Chrome浏览器中，点击Chrome菜单图标，进入 书签 > 书签管理器',
-            '点击搜索栏旁边的菜单图标，点击"导入书签"',
-            '选择包含你的书签的HTML文件',
-            '你的书签现在应该已导入回Chrome'
-          ]
-        },
-        linux: {
-          title: '以下是恢复丢失书签的方法 (Linux):',
-          steps: [
-            '打开你的文件管理器（Nautilus, Dolphin ...）',
-            '进入 ~/.config/google-chrome（在Nautilus中使用Ctrl+L）',
-            '搜索 Bookmarks*，你会看到名为 Bookmarks 和/或 Bookmarks.bak 的文件列表（注意：如果有多个用户使用同一个Chrome，其他用户的书签也会被列出）',
-            '用鼠标选择所有文件并拖拽到下面的区域',
-            '下载所有HTML文件',
-            '用Chrome打开每个HTML文件，确定包含你的书签的HTML文件（注意：最大的文件很可能是正确的）',
-            '在Chrome浏览器中，点击Chrome菜单图标，进入 书签 > 书签管理器',
-            '点击搜索栏旁边的菜单图标，点击"导入书签"',
-            '选择包含你的书签的HTML文件',
-            '你的书签现在应该已导入回Chrome'
-          ]
-        },
-        google: {
-          title: '如果你确信存储在Google服务器中的Chrome同步数据仍有你的书签，以下是从Google服务器检索它们的方法:',
-          steps: [
-            '前往 Google Takeout 并登录用于Chrome同步的Google账户',
-            '点击"全不选"按钮',
-            '在产品列表中勾选"Chrome"',
-            '展开"所有Chrome数据类型"',
-            '点击"选择Chrome数据"选项',
-            '在弹窗中，勾选"书签"选项并取消选择其余选项',
-            '滚动到页面底部并点击"下一步"按钮',
-            '点击"创建归档"按钮',
-            '下载并解压归档文件',
-            '在解压的文件夹中，导航到"Chrome"文件夹。名为"Bookmarks"的HTML文件就是我们需要的',
-            '在Chrome浏览器中，点击Chrome菜单图标，进入 书签 > 书签管理器',
-            '点击搜索栏旁边的菜单图标，点击"导入书签"',
-            '选择包含你的书签的HTML文件',
-            '你的书签现在应该已导入回Chrome'
-          ]
-        }
-      },
-      
-      // 其他恢复方式
-      otherMethods: {
-        title: '其他恢复书签的方法',
-        personalBackup: {
-          title: '个人备份',
-          content: '在计算机备份可用的情况下，在备份中找到书签文件，将它们上传到此工具并继续上述步骤。'
-        },
-        oldDevices: {
-          title: '从旧设备恢复',
-          content: '你是否有一台设备（例如：旧笔记本电脑）已登录到你的Google账户，并且自你的书签丢失以来没有同步过？如果是这样，在该设备中找到文件，将它们上传到此工具并继续上述步骤。'
-        },
-        tipsAndTricks: {
-          title: '提示和技巧',
-          content: '你可以使用此工具或书签管理器中的"导出书签"功能来生成可用作书签存档/备份的HTML文件。定期制作备份对于防止将来再次丢失书签很有用。'
-        }
-      },
-      
-      disclaimer: '免责声明：这不是Google的官方产品。'
+      title: 'Chrome书签恢复',
+      description: 'Chrome浏览器书签文件恢复工具',
+      upload_file: '上传书签文件',
+      file_analysis: '文件分析',
+      bookmark_list: '书签列表',
+      export_bookmarks: '导出书签',
+      recovery_success: '恢复成功',
+      file_format_error: '文件格式错误'
+    },
+    seal_generator: {
+      title: '印章生成器',
+      description: '电子印章制作工具，支持公司印章和个人印章',
+      basic_settings: '基础参数',
+      text_settings: '文字设置',
+      border_settings: '边框设置',
+      seal_type: '印章样式',
+      company_round: '公司圆章',
+      company_oval: '公司椭圆章',
+      personal_square: '个人方章',
+      personal_round: '个人圆章',
+      seal_size: '印章大小',
+      seal_color: '印章颜色',
+      background_color: '背景颜色',
+      main_text: '主文字',
+      center_text: '中心文字',
+      header_text: '抬头文字',
+      sub_text: '副文字',
+      font_size: '字体大小',
+      main_font_size: '主文字大小',
+      center_font_size: '中心文字大小',
+      outer_border_width: '外边线宽度',
+      inner_border_width: '内边线宽度',
+      show_star: '显示五角星',
+      generate_seal: '生成印章',
+      download_seal: '下载印章',
+      clear_all: '清空',
+      seal_preview: '印章预览',
+      company_name_placeholder: '公司名称',
+      personal_name_placeholder: '姓名',
+      center_text_placeholder: '印',
+      header_text_placeholder: '例：总公司、分公司',
+      sub_text_placeholder: '例：有限公司、股份有限公司',
+      preview_tip: '请填写印章信息并点击生成',
+      usage_instructions: '使用说明',
+      company_seal_features: '公司印章功能',
+      personal_seal_features: '个人印章功能',
+      important_notice: '重要提示',
+      legal_notice: '本工具生成的印章仅供学习和测试使用，请勿用于非法用途。正式的公司印章需要到相关部门进行备案注册。'
     }
   }
 } 

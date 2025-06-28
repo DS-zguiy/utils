@@ -5,8 +5,8 @@
       <div class="flex items-center bg-card rounded-md p-1 border">
         <button
           :class="[
-            'px-4 py-2 text-sm font-medium transition-all rounded-l-md',
-            mode === 'diff' ? 'bg-primary text-white shadow-sm' : 'text-secondary hover:text-primary'
+            'px-4 py-2 text-sm font-medium rounded-l transition-all',
+            mode === 'diff' ? 'bg-primary-500 text-white shadow-sm' : 'text-secondary hover:text-primary'
           ]"
           @click="mode = 'diff'"
         >
@@ -14,8 +14,8 @@
         </button>
         <button
           :class="[
-            'px-4 py-2 text-sm font-medium transition-all rounded-r-md',
-            mode === 'add' ? 'bg-primary text-white shadow-sm' : 'text-secondary hover:text-primary'
+            'px-4 py-2 text-sm font-medium rounded-r transition-all',
+            mode === 'add' ? 'bg-primary-500 text-white shadow-sm' : 'text-secondary hover:text-primary'
           ]"
           @click="mode = 'add'"
         >
