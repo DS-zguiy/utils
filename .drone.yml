@@ -66,7 +66,7 @@ steps:
       #   from_secret: server_ssh_key
       port: 22
       source: dist/*
-      target: /www/wwwroot/show.zguiy.com/
+      target: /www/wwwroot/utils.zguiy.com/
       strip_components: 1
     when:
       branch:
