@@ -19,7 +19,8 @@ import {
   faExternalLinkAlt, faCopy, faCheck, faCompress, faExpand,
   faTrash, faSync, faFolderOpen, faFolder, faSpinner,
   faSave, faHistory, faEdit as faEditIcon, faTrashAlt,
-  faSun, faMoon, faHome, faArrowLeft, faArrowUp, faClipboard
+  faSun, faMoon, faHome, faArrowLeft, faArrowUp, faClipboard,
+  faStamp, faDownload, faEye, faInfoCircle, faExclamationTriangle
 } from '@fortawesome/free-solid-svg-icons'
 
 import { faStar as farStar } from '@fortawesome/free-regular-svg-icons'
@@ -39,6 +40,7 @@ library.add(
   faTrash, faSync, faFolderOpen, faFolder, faSpinner,
   faSave, faHistory, faEditIcon, faTrashAlt,
   faSun, faMoon, faHome, faArrowLeft, faArrowUp, faClipboard,
+  faStamp, faDownload, faEye, faInfoCircle, faExclamationTriangle,
   farStar, faGithub
 )
 

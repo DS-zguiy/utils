@@ -14,7 +14,7 @@
               :key="'from-' + base.id"
               :class="[
                 'px-3 py-2 text-sm rounded transition-all',
-                fromBase === base.id ? 'bg-primary text-white' : 'btn-secondary'
+                fromBase === base.id ? 'bg-primary-500 text-white' : 'btn-secondary'
               ]"
               @click="setFromBase(base.id)"
             >
@@ -44,7 +44,7 @@
               :key="'to-' + base.id"
               :class="[
                 'px-3 py-2 text-sm rounded transition-all',
-                toBase === base.id ? 'bg-primary text-white' : 'btn-secondary'
+                toBase === base.id ? 'bg-primary-500 text-white' : 'btn-secondary'
               ]"
               @click="setToBase(base.id)"
             >

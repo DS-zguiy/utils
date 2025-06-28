@@ -176,7 +176,7 @@
                   <div class="space-y-1">
                     <div class="flex items-start gap-2">
                       <span class="text-xs text-tertiary min-w-[40px]">完整:</span>
-                      <code class="text-sm text-primary bg-primary/10 px-1 rounded break-all">
+                      <code class="text-sm text-primary-600 bg-primary-100 px-1 rounded break-all">
                         {{ match[0] || '' }}
                       </code>
                     </div>
@@ -187,7 +187,7 @@
                       class="flex items-start gap-2"
                     >
                       <span class="text-xs text-tertiary min-w-[40px]">组 {{ group }}:</span>
-                      <code class="text-sm text-primary bg-primary/10 px-1 rounded break-all">
+                      <code class="text-sm text-primary-600 bg-primary-100 px-1 rounded break-all">
                         {{ match[group] || '(空)' }}
                       </code>
                     </div>
