@@ -3,7 +3,7 @@ import { ref, watch } from 'vue'
 type Theme = 'light' | 'dark'
 
 // 全局主题状态
-const currentTheme = ref<Theme>('dark')
+const currentTheme = ref<Theme>('light')
 
 export const useTheme = () => {
   // 切换主题
